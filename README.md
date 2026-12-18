@@ -10,7 +10,7 @@ Follow me on LinkedIn : https://www.linkedin.com/in/ashishpatel2604/
 | 2    | **Yolact++**                                 | https://bit.ly/3o5OaU3 |
 | 3    | **YOLO Series**                              | https://bit.ly/3650LAJ |
 | 4    | **Detr**                                     | https://bit.ly/39S5F57 |
-| 5    | **Vision Transformer**                       | https://bit.ly/39UMHLd |
+| 5    | **Vision Transformer**                        | https://bit.ly/39UMHLd |
 | 6    | **Dynamic RCNN**                             | https://bit.ly/3939gy5 |
 | 7    | **DeiT: (Data-efficient image Transformer)** | https://bit.ly/363ZABt |
 | 8    | **Yolov5**                                   | https://bit.ly/39QHTXq |
